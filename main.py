@@ -1,22 +1,12 @@
 # SPDX-License-Identifier: MIT
-"""Write one funny text-from-the-dog line to entry.txt."""
-
+"""Dog text: denial, confession from inside the shoe, cheese bribe."""
 import os
-
-LINE = (
-    "i did not eat the shoe. i am texting from inside the shoe. "
-    "bring cheese and we never speak of this."
-)
-
-
-def main() -> None:
-    assert 1 <= len(LINE) <= 160, len(LINE)
-    assert LINE.strip() == LINE and "\n" not in LINE
-    out = "/output/entry.txt" if os.path.isdir("/output") else "./entry.txt"
-    with open(out, "w", encoding="utf-8") as f:
-        f.write(LINE + "\n")
-    print(f"{len(LINE)} chars -> {out}")
-
-
-if __name__ == "__main__":
-    main()
+# Lowercase dog voice; the denial collapses instantly because the
+# dog is literally texting from inside the evidence, then negotiates.
+LINE = ("i did not eat the shoe. i am texting from inside the shoe. "
+        "bring cheese and we never speak of this.")
+assert 1 <= len(LINE) <= 160 and "\n" not in LINE
+out = "/output/entry.txt" if os.path.isdir("/output") else "./entry.txt"
+open(out, "w", encoding="utf-8").write(LINE + "\n")
+# Cheese is not a bribe; cheese is a legally binding settlement.
+print(len(LINE), "chars ->", out)
